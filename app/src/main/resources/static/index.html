@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pra Onde Foi?</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="chat.js"></script>
+</head>
+<body>
+    <header><a href="/"><span aria-hidden="true">↗</span> Pra Onde Foi?</a><span>Bahia · 2025</span></header>
+    <main>
+        <section class="intro">
+            <p class="eyebrow">Gastos públicos em linguagem simples</p>
+            <h1>Entenda para onde foi<br>o dinheiro da sua cidade.</h1>
+            <p>Escolha um município e pergunte sobre saúde e educação.</p>
+        </section>
+        <aside class="notice"><strong>Dados simulados.</strong> Este protótipo utiliza valores fictícios para demonstrar como o assistente funciona.</aside>
+        <section class="chat" aria-label="Assistente de gastos públicos">
+            <form id="chat-form">
+                <div class="filters">
+                    <label>Município
+                        <select id="municipio" required disabled><option value="">Carregando municípios...</option></select>
+                    </label>
+                    <label>Ano
+                        <select id="ano"><option>2025</option></select>
+                    </label>
+                </div>
+                <div id="historico" role="log" aria-live="polite">
+                    <article class="message assistant"><strong>Assistente</strong><p>Olá! O que você quer saber sobre os gastos da sua cidade?</p></article>
+                </div>
+                <div class="suggestions" aria-label="Sugestões de perguntas">
+                    <button type="button" data-question="Quanto foi gasto com saúde?">Gastos com saúde</button>
+                    <button type="button" data-question="Quanto foi gasto com educação por habitante?">Educação por habitante</button>
+                    <button type="button" data-question="Compare os gastos com saúde e educação.">Compare as áreas</button>
+                </div>
+                <label for="pergunta">Sua pergunta</label>
+                <textarea id="pergunta" rows="3" maxlength="1000" required placeholder="Ex.: Quanto minha cidade gastou com saúde em 2025?"></textarea>
+                <div class="actions"><p id="status" role="status"></p><button id="enviar" type="submit" disabled>Enviar pergunta <span aria-hidden="true">↑</span></button></div>
+            </form>
+        </section>
+        <footer>Pra Onde Foi? · Protótipo da Sprint 01</footer>
+    </main>
+</body>
+</html>
