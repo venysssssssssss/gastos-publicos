@@ -1,0 +1,39 @@
+name: dados
+
+on:
+  pull_request:
+    paths: ["data/**", "db/**", "docker-compose.yml", ".github/workflows/dados.yml"]
+  push:
+    branches: [main]
+    paths: ["data/**", "db/**", "docker-compose.yml", ".github/workflows/dados.yml"]
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: data
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: data/normalizer
+
+      - name: Testes offline (Python + Rust)
+        run: make test
+
+      # Sem chamar as APIs do governo: migra o banco e carrega o gold da amostra gravada,
+      # o que exercita COPY, CHECKs da migração e permissões do app_reader.
+      - name: Migrações + carga da amostra
+        env:
+          ANOS: "2024,2025"
+        run: |
+          make db
+          uv run python -m pipeline.transform tests/fixtures/bronze
+          set -a; . ../.env; set +a
+          uv run python -m pipeline.load
+          docker compose -f ../docker-compose.yml exec -T postgres \
+            psql -U "$POSTGRES_USER" -d "$POSTGRES_DB" -v ON_ERROR_STOP=1 \
+            -c "SELECT fonte, tabela, linhas_carregadas FROM gold.carga_log"

@@ -7,3 +7,4 @@ data/gold/
 data/.venv/
 __pycache__/
 .pytest_cache/
+data/normalizer/target/

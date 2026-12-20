@@ -1,0 +1,16 @@
+[package]
+name = "normalizer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+arrow = "60.2.0"
+chrono = "0.4.46"
+csv = "1.4.0"
+encoding_rs = "0.8.44"
+encoding_rs_io = "0.1.8"
+parquet = { version = "60.2.0", default-features = false, features = ["arrow", "snap"] }
+
+[dev-dependencies]
+bytes = "1.12.2"

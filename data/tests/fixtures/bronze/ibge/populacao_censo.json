@@ -35,6 +35,19 @@
        "serie": {
         "2022": "2417678"
        }
+      },
+      {
+       "localidade": {
+        "id": "2922250",
+        "nivel": {
+         "id": "N6",
+         "nome": "Município"
+        },
+        "nome": "Muquém do São Francisco - BA"
+       },
+       "serie": {
+        "2022": "10443"
+       }
       }
      ]
     }

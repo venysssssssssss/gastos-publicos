@@ -81,6 +81,46 @@
      }
     }
    }
+  },
+  {
+   "id": 2922250,
+   "nome": "Muquém do São Francisco",
+   "microrregiao": {
+    "id": 29006,
+    "nome": "Barra",
+    "mesorregiao": {
+     "id": 2902,
+     "nome": "Vale São-Franciscano da Bahia",
+     "UF": {
+      "id": 29,
+      "sigla": "BA",
+      "nome": "Bahia",
+      "regiao": {
+       "id": 2,
+       "sigla": "NE",
+       "nome": "Nordeste"
+      }
+     }
+    }
+   },
+   "regiao-imediata": {
+    "id": 290021,
+    "nome": "Xique-Xique ¿ Barra",
+    "regiao-intermediaria": {
+     "id": 2907,
+     "nome": "Irecê",
+     "UF": {
+      "id": 29,
+      "sigla": "BA",
+      "nome": "Bahia",
+      "regiao": {
+       "id": 2,
+       "sigla": "NE",
+       "nome": "Nordeste"
+      }
+     }
+    }
+   }
   }
  ]
 }

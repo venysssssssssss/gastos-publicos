@@ -1,4 +1,8 @@
-"""Carrega data/gold/*.parquet no Postgres (schema gold). Recarga completa numa transação: idempotente."""
+"""Carrega data/gold/*.parquet no Postgres (schema gold).
+
+Uma transação: TRUNCATE das tabelas gold + COPY + registro no carga_log. Ou entra tudo, ou nada.
+Recarga completa, então rodar de novo não duplica (o carga_log é histórico e só acrescenta).
+"""
 import os
 
 import duckdb
@@ -15,18 +19,22 @@ def dsn() -> str:
             f"password={e['POSTGRES_PASSWORD']}")
 
 
+def copiar(cur: psycopg.Cursor, tabela: str, rel: duckdb.DuckDBPyRelation) -> None:
+    colunas = ", ".join(rel.columns)
+    with cur.copy(f"COPY {tabela} ({colunas}) FROM STDIN") as copy:
+        for linha in rel.fetchall():
+            copy.write_row(linha)
+
+
 def main() -> None:
     gold = DATA_DIR / "gold"
     with psycopg.connect(dsn()) as pg, pg.cursor() as cur:
-        # filhas antes da mãe por causa da FK; CASCADE cobre tabelas gold ainda vazias
-        cur.execute("TRUNCATE " + ", ".join(f"gold.{t}" for t in reversed(GOLD_TABELAS)) + " CASCADE")
+        cur.execute("TRUNCATE " + ", ".join(f"gold.{t}" for t in GOLD_TABELAS) + " RESTART IDENTITY")
         for t in GOLD_TABELAS:
             rel = duckdb.read_parquet(str(gold / f"{t}.parquet"))
-            colunas = ", ".join(rel.columns)
-            with cur.copy(f"COPY gold.{t} ({colunas}) FROM STDIN") as copy:
-                for linha in rel.fetchall():
-                    copy.write_row(linha)
-            print(f"gold.{t}: {len(rel)} linhas carregadas")
+            copiar(cur, f"gold.{t}", rel)
+            print(f"gold.{t}: {len(rel)} linhas carregadas", flush=True)
+        copiar(cur, "gold.carga_log", duckdb.read_parquet(str(gold / "carga_log.parquet")))
     # o `with` faz commit só se tudo deu certo
 
 

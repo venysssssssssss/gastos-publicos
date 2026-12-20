@@ -3,16 +3,14 @@
 Retomável: arquivo já baixado é pulado. Rode de novo após uma falha.
 """
 import json
-import time
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlencode
 
 import httpx
 
-from collectors.common import ANOS, BRONZE, salvar
+from collectors.common import ANOS, BRONZE, get_json, salvar
 
 API = "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca"
-TENTATIVAS = 8  # até ~2 min de espera somando os intervalos
 
 
 def url_dca(cod_ibge: str, ano: int) -> str:
@@ -24,23 +22,11 @@ def baixar(http: httpx.Client, cod_ibge: str, ano: int) -> str:
     if destino.exists():
         return "pulado"
     url = url_dca(cod_ibge, ano)
-    for tentativa in range(TENTATIVAS):
-        try:
-            r = http.get(url)
-            if r.status_code == 429 or r.status_code >= 500:
-                raise httpx.HTTPStatusError(f"HTTP {r.status_code} em {url}", request=r.request, response=r)
-            r.raise_for_status()
-            payload = r.json()
-            if payload.get("hasMore"):
-                raise RuntimeError(f"paginação não tratada: {url}")
-            salvar(destino, url, payload)
-            return "ok" if payload["items"] else "vazio"
-        except (httpx.TransportError, httpx.HTTPStatusError):
-            if tentativa == TENTATIVAS - 1:
-                raise
-            print(f"siconfi: tentativa {tentativa + 1} falhou ({cod_ibge}/{ano}), aguardando", flush=True)
-            time.sleep(min(2 ** tentativa, 60))
-    raise AssertionError("inalcançável")
+    payload = get_json(http, url, f"siconfi {cod_ibge}/{ano}")
+    if payload.get("hasMore"):
+        raise RuntimeError(f"paginação não tratada: {url}")
+    salvar(destino, url, payload)
+    return "ok" if payload["items"] else "vazio"
 
 
 def main() -> None:

@@ -7,6 +7,7 @@ from decimal import Decimal
 import psycopg
 
 from pipeline.load import dsn
+from pipeline.transform import GOLD_TABELAS
 
 SALVADOR = "2927408"
 ANOS = [int(a) for a in os.environ.get("ANOS", "2023,2024,2025").split(",")]
@@ -33,6 +34,22 @@ def checar(cur) -> None:
 
     assert um(cur, "SELECT count(*) FROM gold.gasto_area_ano WHERE por_habitante IS NULL "
                    "OR media_estado_ph IS NULL OR fonte_url IS NULL OR valor_pago < 0") == 0
+    # resumo, porte, transferências, emendas, obras
+    assert um(cur, "SELECT count(*) FROM gold.municipio WHERE porte IS NULL") == 0
+    assert um(cur, "SELECT count(*) FROM gold.gasto_area_ano WHERE media_porte_ph IS NULL") == 0
+    assert um(cur, "SELECT top_areas[1] FROM gold.resumo_municipio_ano WHERE cod_ibge = %s AND ano = %s",
+              SALVADOR, ANOS[-1]) is not None
+    assert um(cur, """SELECT count(DISTINCT cod_ibge) FROM gold.transferencia_ano""") == 417, \
+        "todo município da BA recebe FPM: esperado 417 com transferência"
+    assert um(cur, """SELECT sum(valor) FROM gold.transferencia_ano WHERE cod_ibge = %s AND ano = %s
+                      AND programa LIKE %s""", SALVADOR, ANOS[-1], "%FPM%") > 0
+    assert um(cur, "SELECT count(*) FROM gold.emenda") > 0
+    assert um(cur, "SELECT count(*) FROM gold.obra") > 0
+    assert um(cur, """SELECT count(*) FROM gold.obra WHERE situacao NOT IN
+                      ('cadastrada', 'em execução', 'concluída', 'paralisada', 'cancelada')""") == 0
+    fontes = {r[0] for r in cur.execute("SELECT DISTINCT fonte FROM gold.carga_log")}
+    assert fontes == {"ibge", "siconfi", "transparencia", "obrasgov"}, f"carga_log sem as 4 fontes: {fontes}"
+
     errado = um(cur, """
         SELECT count(*) FROM gold.gasto_area_ano g
         JOIN gold.municipio m USING (cod_ibge)
@@ -45,7 +62,8 @@ def checar_app_reader() -> None:
                   .replace(f"password={os.environ['POSTGRES_PASSWORD']}",
                            f"password={os.environ['APP_READER_PASSWORD']}")
     with psycopg.connect(leitor) as pg:
-        assert um(pg.cursor(), "SELECT count(*) FROM gold.gasto_area_ano") > 0
+        for tabela in ["gasto_area_ano", "resumo_municipio_ano", "transferencia_ano", "emenda", "obra", "carga_log"]:
+            assert um(pg.cursor(), f"SELECT count(*) FROM gold.{tabela}") > 0, f"app_reader não lê gold.{tabela}"
         try:
             pg.execute("INSERT INTO gold.municipio (cod_ibge, nome, uf) VALUES ('0000000', 'x', 'XX')")
         except psycopg.errors.InsufficientPrivilege:
@@ -57,13 +75,13 @@ def main() -> None:
     with psycopg.connect(dsn()) as pg:
         cur = pg.cursor()
         checar(cur)
-        antes = um(cur, "SELECT count(*) FROM gold.gasto_area_ano")
+        antes = [um(cur, f"SELECT count(*) FROM gold.{t}") for t in GOLD_TABELAS]
     subprocess.run([sys.executable, "-m", "pipeline.load"], check=True)  # recarga não pode duplicar
     with psycopg.connect(dsn()) as pg:
-        depois = um(pg.cursor(), "SELECT count(*) FROM gold.gasto_area_ano")
+        depois = [um(pg.cursor(), f"SELECT count(*) FROM gold.{t}") for t in GOLD_TABELAS]
     assert antes == depois, f"recarga mudou contagem: {antes} → {depois}"
     checar_app_reader()
-    print(f"e2e verde: {depois} linhas em gold.gasto_area_ano")
+    print("e2e verde: " + ", ".join(f"gold.{t}={n}" for t, n in zip(GOLD_TABELAS, depois)))
 
 
 if __name__ == "__main__":
