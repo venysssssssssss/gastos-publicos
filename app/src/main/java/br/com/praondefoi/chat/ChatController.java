@@ -2,6 +2,7 @@ package br.com.praondefoi.chat;
 
 import java.util.List;
 
+import br.com.praondefoi.repository.MunicipioRepository;
 import br.com.praondefoi.tools.GastoTools;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.Max;
@@ -22,7 +23,7 @@ public class ChatController {
     public record ChatRequest(@NotBlank @Pattern(regexp = "[0-9]{7}") String municipio,
                               @NotNull @Min(1900) @Max(2100) Integer ano,
                               @NotBlank @Size(max = 1000) String pergunta) {}
-    public record ChatResponse(String resposta, int ano, boolean ficticio, String fonte) {}
+    public record ChatResponse(String resposta, int ano, String fonte) {}
     public record Erro(String mensagem) {}
 
     private final ChatService chatService;
@@ -34,14 +35,14 @@ public class ChatController {
     }
 
     @GetMapping("/municipios")
-    public List<GastoTools.Municipio> municipios() {
+    public List<MunicipioRepository.Municipio> municipios() {
         return tools.municipios();
     }
 
     @PostMapping("/chat")
     public ChatResponse chat(@Valid @RequestBody ChatRequest request) {
         return new ChatResponse(chatService.responder(request.municipio(), request.ano(), request.pergunta()),
-                request.ano(), true, GastoTools.FONTE);
+                request.ano(), GastoTools.FONTE);
     }
 
     @ExceptionHandler(MethodArgumentNotValidException.class)

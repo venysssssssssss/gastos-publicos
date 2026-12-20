@@ -8,14 +8,14 @@
     <script defer src="chat.js"></script>
 </head>
 <body>
-    <header><a href="/"><span aria-hidden="true">↗</span> Pra Onde Foi?</a><span>Bahia · 2025</span></header>
+    <header><a href="/"><span aria-hidden="true">↗</span> Pra Onde Foi?</a><span>Bahia · 2023–2025</span></header>
     <main>
         <section class="intro">
             <p class="eyebrow">Gastos públicos em linguagem simples</p>
             <h1>Entenda para onde foi<br>o dinheiro da sua cidade.</h1>
-            <p>Escolha um município e pergunte sobre saúde e educação.</p>
+            <p>Escolha um município e pergunte como o dinheiro foi gasto: saúde, educação, urbanismo e mais.</p>
         </section>
-        <aside class="notice"><strong>Dados simulados.</strong> Este protótipo utiliza valores fictícios para demonstrar como o assistente funciona.</aside>
+        <aside class="notice"><strong>Dados oficiais.</strong> Despesas pagas declaradas ao Siconfi (Tesouro Nacional) e população do IBGE. Cada resposta traz o link da fonte para você conferir.</aside>
         <section class="chat" aria-label="Assistente de gastos públicos">
             <form id="chat-form">
                 <div class="filters">
@@ -23,7 +23,7 @@
                         <select id="municipio" required disabled><option value="">Carregando municípios...</option></select>
                     </label>
                     <label>Ano
-                        <select id="ano"><option>2025</option></select>
+                        <select id="ano"><option>2025</option><option>2024</option><option>2023</option></select>
                     </label>
                 </div>
                 <div id="historico" role="log" aria-live="polite">
@@ -39,7 +39,7 @@
                 <div class="actions"><p id="status" role="status"></p><button id="enviar" type="submit" disabled>Enviar pergunta <span aria-hidden="true">↑</span></button></div>
             </form>
         </section>
-        <footer>Pra Onde Foi? · Protótipo da Sprint 01</footer>
+        <footer>Pra Onde Foi? · Fontes: Siconfi e IBGE</footer>
     </main>
 </body>
 </html>

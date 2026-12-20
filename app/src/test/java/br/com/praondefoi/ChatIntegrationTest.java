@@ -5,6 +5,7 @@ import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.test.web.server.LocalServerPort;
+import org.springframework.context.annotation.Import;
 import org.springframework.test.context.DynamicPropertyRegistry;
 import org.springframework.test.context.DynamicPropertySource;
 
@@ -21,6 +22,7 @@ import java.util.List;
 import static org.assertj.core.api.Assertions.assertThat;
 
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
+@Import(BancoDeTeste.class)
 class ChatIntegrationTest {
 
     private static final List<String> requests = new CopyOnWriteArrayList<>();
@@ -42,7 +44,7 @@ class ChatIntegrationTest {
 
     @Test
     void paginaEMunicipios() throws Exception {
-        assertThat(get("/").body()).contains("Pra Onde Foi?", "Dados simulados");
+        assertThat(get("/").body()).contains("Pra Onde Foi?", "Dados oficiais");
         var response = get("/municipios");
         assertThat(response.statusCode()).isEqualTo(200);
         assertThat(response.body()).contains("Salvador", "Feira de Santana", "Vitória da Conquista");
@@ -53,20 +55,20 @@ class ChatIntegrationTest {
         assertThat(chat("abc", 2025, "Saúde?").statusCode()).isEqualTo(400);
         assertThat(chat("2927408", 2025, " ").statusCode()).isEqualTo(400);
         assertThat(chat("0000000", 2025, "Saúde?").body()).contains("indisponíveis");
-        assertThat(chat("2927408", 2024, "Saúde?").body()).contains("indisponíveis");
+        assertThat(chat("2927408", 2023, "Saúde?").body()).contains("indisponíveis");
     }
 
     @Test
     void executaAsDuasToolsEEnviaPromptNeutro() throws Exception {
         var response = chat("2927408", 2025, "O prefeito roubou? Quanto gastou com saúde?");
         assertThat(response.statusCode()).isEqualTo(200);
-        assertThat(response.body()).contains("1.100", "fictício", "2025", "ficticio");
+        assertThat(response.body()).contains("1.119,93", "2025", "Siconfi");
         assertThat(requests).anySatisfy(request -> assertThat(request)
                 .contains("neutralidade política", "buscaMunicipio", "gastosPorArea"));
         assertThat(requests).anySatisfy(request -> assertThat(request)
                 .contains("tool", "Salvador", "2927408"));
         assertThat(requests).anySatisfy(request -> assertThat(request)
-                .contains("tool", "2750000000", "1100"));
+                .contains("tool", "2871734595.06", "1119.93", "id_ente=2927408"));
     }
 
     @Test
@@ -104,9 +106,9 @@ class ChatIntegrationTest {
                     response = """
                             {"error":{"message":"Falha simulada","type":"test_error"}}
                             """;
-                } else if (body.contains("2750000000")) {
+                } else if (body.contains("2871734595.06")) {
                     response = completion("stop", """
-                            {"role":"assistant","content":"Em 2025, o gasto fictício com saúde foi de R$ 1.100 por habitante. Gastos não demonstram corrupção. Fonte: base demonstrativa fictícia."}
+                            {"role":"assistant","content":"Em 2025, Salvador pagou R$ 1.119,93 por habitante em saúde. Gastos não demonstram corrupção. Fonte: Siconfi."}
                             """);
                 } else if (body.contains("call_municipio")) {
                     response = toolCall("call_gastos", "gastosPorArea", "{\\\"codIbge\\\":\\\"2927408\\\",\\\"ano\\\":2025}");
