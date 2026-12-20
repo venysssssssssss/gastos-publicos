@@ -1,0 +1,86 @@
+{
+ "url": "https://servicodados.ibge.gov.br/api/v1/localidades/estados/29/municipios",
+ "coletado_em": "2026-12-20T03:04:58.277218+00:00",
+ "payload": [
+  {
+   "id": 2910800,
+   "nome": "Feira de Santana",
+   "microrregiao": {
+    "id": 29012,
+    "nome": "Feira de Santana",
+    "mesorregiao": {
+     "id": 2903,
+     "nome": "Centro Norte Baiano",
+     "UF": {
+      "id": 29,
+      "sigla": "BA",
+      "nome": "Bahia",
+      "regiao": {
+       "id": 2,
+       "sigla": "NE",
+       "nome": "Nordeste"
+      }
+     }
+    }
+   },
+   "regiao-imediata": {
+    "id": 290029,
+    "nome": "Feira de Santana",
+    "regiao-intermediaria": {
+     "id": 2910,
+     "nome": "Feira de Santana",
+     "UF": {
+      "id": 29,
+      "sigla": "BA",
+      "nome": "Bahia",
+      "regiao": {
+       "id": 2,
+       "sigla": "NE",
+       "nome": "Nordeste"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 2927408,
+   "nome": "Salvador",
+   "microrregiao": {
+    "id": 29021,
+    "nome": "Salvador",
+    "mesorregiao": {
+     "id": 2905,
+     "nome": "Metropolitana de Salvador",
+     "UF": {
+      "id": 29,
+      "sigla": "BA",
+      "nome": "Bahia",
+      "regiao": {
+       "id": 2,
+       "sigla": "NE",
+       "nome": "Nordeste"
+      }
+     }
+    }
+   },
+   "regiao-imediata": {
+    "id": 290001,
+    "nome": "Salvador",
+    "regiao-intermediaria": {
+     "id": 2901,
+     "nome": "Salvador",
+     "UF": {
+      "id": 29,
+      "sigla": "BA",
+      "nome": "Bahia",
+      "regiao": {
+       "id": 2,
+       "sigla": "NE",
+       "nome": "Nordeste"
+      }
+     }
+    }
+   }
+  }
+ ]
+}

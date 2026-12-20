@@ -72,4 +72,17 @@ Os testes cobrem a API HTTP, as ferramentas, valores por habitante, casos sem da
 
 Os números demonstram somente o fluxo do protótipo. A revisão das respostas do modelo requer uma chave NVIDIA válida.
 
+## Pipeline de dados
+
+A pasta `data/` coleta dados reais da Bahia (IBGE e Siconfi, 2023–2025) e grava as tabelas `gold` no Postgres. Pré-requisitos: Docker e [uv](https://docs.astral.sh/uv/).
+
+```bash
+cp .env.example .env   # troque as senhas; mude POSTGRES_PORT se a 5432 estiver ocupada
+cd data
+make test              # testes offline com amostra real gravada
+make e2e               # Postgres + Flyway + coleta + carga + checagens (precisa de internet)
+```
+
+A primeira coleta faz cerca de 1.250 consultas ao Siconfi e pode levar alguns minutos. Se for interrompida, rode de novo: os arquivos já baixados são pulados. As decisões estão em [docs/superpowers/specs/2026-12-20-fatia-fina-dados-design.md](docs/superpowers/specs/2026-12-20-fatia-fina-dados-design.md).
+
 Veja o [plano do projeto](docs/PLANO.md) e o [guia de trabalho](docs/COMO-TRABALHAMOS.md).
