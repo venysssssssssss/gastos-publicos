@@ -1,0 +1,143 @@
+{
+ "url": "fixture",
+ "coletado_em": "2026-12-20",
+ "payload": {
+  "data": [
+   {
+    "id_projeto_investimento": "4057.29-04",
+    "id_geometria": 6973,
+    "sg_uf": "BA",
+    "no_municipio": "Salvador",
+    "cod_ibge": 2927408,
+    "origem_geometria": "Par de Lat/Long",
+    "geometria_wkt": null
+   },
+   {
+    "id_projeto_investimento": "72740.29-97",
+    "id_geometria": 1227288,
+    "sg_uf": "BA",
+    "no_municipio": "Salvador",
+    "cod_ibge": 2927408,
+    "origem_geometria": "Par de Lat/Long",
+    "geometria_wkt": null
+   },
+   {
+    "id_projeto_investimento": "70027.29-71",
+    "id_geometria": 1224924,
+    "sg_uf": "BA",
+    "no_municipio": "Salvador",
+    "cod_ibge": 2927408,
+    "origem_geometria": "Par de Lat/Long",
+    "geometria_wkt": null
+   },
+   {
+    "id_projeto_investimento": "81200.29-88",
+    "id_geometria": 1246958,
+    "sg_uf": "BA",
+    "no_municipio": "Salvador",
+    "cod_ibge": 2927408,
+    "origem_geometria": "Par de Lat/Long",
+    "geometria_wkt": null
+   },
+   {
+    "id_projeto_investimento": "134097.29-68",
+    "id_geometria": 1609452,
+    "sg_uf": "BA",
+    "no_municipio": "Salvador",
+    "cod_ibge": 2927408,
+    "origem_geometria": "Par de Lat/Long",
+    "geometria_wkt": null
+   },
+   {
+    "id_projeto_investimento": "102006.29-31",
+    "id_geometria": 1673475,
+    "sg_uf": "BA",
+    "no_municipio": "Salvador",
+    "cod_ibge": 2927408,
+    "origem_geometria": "Par de Lat/Long",
+    "geometria_wkt": null
+   },
+   {
+    "id_projeto_investimento": "92314.29-08",
+    "id_geometria": 1826980,
+    "sg_uf": "BA",
+    "no_municipio": "Salvador",
+    "cod_ibge": 2927408,
+    "origem_geometria": "Par de Lat/Long",
+    "geometria_wkt": null
+   },
+   {
+    "id_projeto_investimento": "66342.29-43",
+    "id_geometria": 1867879,
+    "sg_uf": "BA",
+    "no_municipio": "Salvador",
+    "cod_ibge": 2927408,
+    "origem_geometria": "Par de Lat/Long",
+    "geometria_wkt": null
+   },
+   {
+    "id_projeto_investimento": "67130.29-06",
+    "id_geometria": 1868591,
+    "sg_uf": "BA",
+    "no_municipio": "Salvador",
+    "cod_ibge": 2927408,
+    "origem_geometria": "Par de Lat/Long",
+    "geometria_wkt": null
+   },
+   {
+    "id_projeto_investimento": "154131.29-92",
+    "id_geometria": 1885612,
+    "sg_uf": "BA",
+    "no_municipio": "Feira de Santana",
+    "cod_ibge": 2910800,
+    "origem_geometria": "Par de Lat/Long",
+    "geometria_wkt": null
+   },
+   {
+    "id_projeto_investimento": "76909.29-08",
+    "id_geometria": 1884844,
+    "sg_uf": "BA",
+    "no_municipio": "Salvador",
+    "cod_ibge": 2927408,
+    "origem_geometria": "Par de Lat/Long",
+    "geometria_wkt": null
+   },
+   {
+    "id_projeto_investimento": "75530.29-20",
+    "id_geometria": 1881801,
+    "sg_uf": "BA",
+    "no_municipio": "Salvador",
+    "cod_ibge": 2927408,
+    "origem_geometria": "Par de Lat/Long",
+    "geometria_wkt": null
+   },
+   {
+    "id_projeto_investimento": "66178.29-17",
+    "id_geometria": 1867740,
+    "sg_uf": "BA",
+    "no_municipio": "Salvador",
+    "cod_ibge": 2927408,
+    "origem_geometria": "Par de Lat/Long",
+    "geometria_wkt": null
+   },
+   {
+    "id_projeto_investimento": "138906.29-93",
+    "id_geometria": 1865051,
+    "sg_uf": "BA",
+    "no_municipio": "Salvador",
+    "cod_ibge": 2927408,
+    "origem_geometria": "Par de Lat/Long",
+    "geometria_wkt": null
+   },
+   {
+    "id_projeto_investimento": "83664.29-38",
+    "id_geometria": 1901195,
+    "sg_uf": "BA",
+    "no_municipio": "Salvador",
+    "cod_ibge": 2927408,
+    "origem_geometria": "Par de Lat/Long",
+    "geometria_wkt": null
+   }
+  ]
+ }
+}

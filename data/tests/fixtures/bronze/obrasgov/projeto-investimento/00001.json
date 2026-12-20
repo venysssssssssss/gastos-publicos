@@ -1,0 +1,1196 @@
+{
+ "url": "fixture",
+ "coletado_em": "2026-12-20",
+ "payload": {
+  "data": [
+   {
+    "id_projeto_investimento": "72740.29-97",
+    "projeto_estruturante": "NÃO",
+    "desc_nome": "PAC 2 - Construção de Quadra Escolar Coberta 005",
+    "nr_cep": null,
+    "desc_endereco": null,
+    "desc_projeto": "PAC 2 - Construção de Quadra Escolar Coberta 005 Quadra Escolar Coberta com Vestiário",
+    "desc_funcao_social": "PAC 2 - Construção de Quadra Escolar Coberta 005",
+    "desc_meta_global": "Quadra Escolar Coberta com Vestiário",
+    "dt_inicial_prevista": "2015-12-02",
+    "dt_final_prevista": "2018-04-02",
+    "dt_cadastro": "2025-07-24",
+    "ano_cadastro": 2025,
+    "natureza_intervencao": "Obra",
+    "id_natureza_intervencao": 2,
+    "especie_intervencao": "Reforma",
+    "id_especie_intervencao": 3,
+    "situacao": "Concluída",
+    "uf_principal": "BA",
+    "organizacao_resp": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+    "cnpj_organizacao_resp": "00378257000262",
+    "populacao_beneficiada": null,
+    "desc_populacao_beneficiada": null,
+    "qtd_empregos_gerados": null,
+    "ind_bim": null,
+    "dt_inicial_efetiva": null,
+    "dt_final_efetiva": null,
+    "obs_pertinentes_intervencao": null,
+    "sistema_resp": "SIMEC-FNDE",
+    "possui_estudo_viabilidade": "SIM",
+    "repassadores": [],
+    "tomadores": [],
+    "executores": [
+     {
+      "organizacao_executor": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+      "cnpj_executor": "00378257000262"
+     }
+    ],
+    "investimentos_previstos": [
+     {
+      "vl_investimento_previsto": 0.01,
+      "desc_nome_fonte_recurso": "Federal"
+     }
+    ],
+    "ppas": [],
+    "eixos_tipos": [
+     {
+      "eixo": "Econômico",
+      "id_eixo": 3,
+      "tipo": "Infraestrutura Hídrica, Portos, Hidrovia",
+      "id_tipo": 22,
+      "subtipo": "Dragagem, Derrocamento e Associações",
+      "id_subtipo": 36
+     }
+    ],
+    "fotos": [],
+    "pins": [
+     {
+      "pin": "POINT (-38.51083 -12.97111)",
+      "latitude": "12.4850123)",
+      "longitude": "-38.51083"
+     }
+    ],
+    "areas_restricao": [
+     {
+      "area_restricao": "Unidade de Conservação"
+     },
+     {
+      "area_restricao": "Território Quilombola Federal"
+     }
+    ]
+   },
+   {
+    "id_projeto_investimento": "4057.29-04",
+    "projeto_estruturante": null,
+    "desc_nome": "Restituição de valores referente à contratação de empresa para a execução dos serviços de construção da nova Sede da SRPRF/BA",
+    "nr_cep": "41.100-140",
+    "desc_endereco": "Rótula do Abacaxi, s/n, Salvador, Bahia",
+    "desc_projeto": "Contratação de empresa, por meio do Regime Diferenciado de Contratações Públicas (RDC), para a execução dos serviços de construção da nova Sede da Superintendência Regional de Polícia Rodoviária Federal na Bahia (SRPRF/BA), situada na Rótula do Abacaxi, s/n, Salvador, Bahia​,",
+    "desc_funcao_social": "Garantir que a correta execução da obra pública de construção da sede da SPRF-BA e assim preservar o interesse público.",
+    "desc_meta_global": "Entrega da obra pública de construção da sede da SPRF-BA nos termos do contratado. Condições adequadas de infraestrutura para o funcionamento da PRF com a consequente melhoria na qualidade da prestação dos serviços públicos.",
+    "dt_inicial_prevista": "2019-03-12",
+    "dt_final_prevista": "2020-02-03",
+    "dt_cadastro": "2021-10-05",
+    "ano_cadastro": 2021,
+    "natureza_intervencao": "Obra",
+    "id_natureza_intervencao": 2,
+    "especie_intervencao": "Construção",
+    "id_especie_intervencao": 1,
+    "situacao": "Cadastrada",
+    "uf_principal": "BA",
+    "organizacao_resp": "SUPERINTENDENCIA DA POLICIA RODOVIÁRIA FEDERAL NA BAHIA",
+    "cnpj_organizacao_resp": "00394494010956",
+    "populacao_beneficiada": null,
+    "desc_populacao_beneficiada": null,
+    "qtd_empregos_gerados": null,
+    "ind_bim": null,
+    "dt_inicial_efetiva": null,
+    "dt_final_efetiva": null,
+    "obs_pertinentes_intervencao": null,
+    "sistema_resp": "CIPI",
+    "possui_estudo_viabilidade": "NÃO",
+    "repassadores": [
+     {
+      "organizacao_repassador": "POLÍCIA RODOVIÁRIA FEDERAL",
+      "cnpj_repassador": null
+     }
+    ],
+    "tomadores": [
+     {
+      "organizacao_tomador": "SUPERINTENDENCIA DA POLICIA RODOVIÁRIA FEDERAL NA BAHIA",
+      "cnpj_tomador": "00394494010956"
+     }
+    ],
+    "executores": [
+     {
+      "organizacao_executor": "SUPERINTENDENCIA DA POLICIA RODOVIÁRIA FEDERAL NA BAHIA",
+      "cnpj_executor": "00394494010956"
+     }
+    ],
+    "investimentos_previstos": [
+     {
+      "vl_investimento_previsto": 14411.32,
+      "desc_nome_fonte_recurso": "Federal"
+     }
+    ],
+    "ppas": [
+     {
+      "tipo_ppa": "Federal",
+      "desc_ppa": "Lei nº 13.971/2019, art.3º (diretrizes), incisos VI e XVI"
+     }
+    ],
+    "eixos_tipos": [
+     {
+      "eixo": "Administrativo",
+      "id_eixo": 1,
+      "tipo": "Segurança Pública",
+      "id_tipo": 1,
+      "subtipo": "Obras em Imóveis de Uso Público",
+      "id_subtipo": 59
+     }
+    ],
+    "fotos": [],
+    "pins": [
+     {
+      "pin": "POINT(-38.4784156358202 -12.9727020681983)",
+      "latitude": "-12.9727020681983",
+      "longitude": "12.9727020681983)"
+     }
+    ],
+    "areas_restricao": [
+     {
+      "area_restricao": "Unidade de Conservação"
+     },
+     {
+      "area_restricao": "Território Quilombola Federal"
+     }
+    ]
+   },
+   {
+    "id_projeto_investimento": "75530.29-20",
+    "projeto_estruturante": "NÃO",
+    "desc_nome": "ESCOLA LAGOA DE GAUDENCIO",
+    "nr_cep": null,
+    "desc_endereco": null,
+    "desc_projeto": "ESCOLA LAGOA DE GAUDENCIO Tipo de Obra",
+    "desc_funcao_social": "ESCOLA LAGOA DE GAUDENCIO",
+    "desc_meta_global": "Escola 4 Salas",
+    "dt_inicial_prevista": "2013-07-22",
+    "dt_final_prevista": "2016-07-06",
+    "dt_cadastro": "2025-07-25",
+    "ano_cadastro": 2025,
+    "natureza_intervencao": "Obra",
+    "id_natureza_intervencao": 2,
+    "especie_intervencao": "Reforma",
+    "id_especie_intervencao": 3,
+    "situacao": "Concluída",
+    "uf_principal": "BA",
+    "organizacao_resp": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+    "cnpj_organizacao_resp": "00378257000262",
+    "populacao_beneficiada": null,
+    "desc_populacao_beneficiada": "Descrição população beneficiada",
+    "qtd_empregos_gerados": null,
+    "ind_bim": 0,
+    "dt_inicial_efetiva": null,
+    "dt_final_efetiva": null,
+    "obs_pertinentes_intervencao": "Informações Obras Fundo Nacional de Desenvolvimento da Educação",
+    "sistema_resp": "SIMEC-FNDE",
+    "possui_estudo_viabilidade": "SIM",
+    "repassadores": [],
+    "tomadores": [],
+    "executores": [
+     {
+      "organizacao_executor": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+      "cnpj_executor": "00378257000262"
+     }
+    ],
+    "investimentos_previstos": [
+     {
+      "vl_investimento_previsto": 0.01,
+      "desc_nome_fonte_recurso": "Federal"
+     }
+    ],
+    "ppas": [],
+    "eixos_tipos": [
+     {
+      "eixo": "Econômico",
+      "id_eixo": 3,
+      "tipo": "Infraestrutura Hídrica, Portos, Hidrovia",
+      "id_tipo": 22,
+      "subtipo": "Dragagem, Derrocamento e Associações",
+      "id_subtipo": 36
+     }
+    ],
+    "fotos": [],
+    "pins": [
+     {
+      "pin": "POINT (-38.51083 -12.97111)",
+      "latitude": "-12.97111",
+      "longitude": "-38.51083"
+     }
+    ],
+    "areas_restricao": [
+     {
+      "area_restricao": "Território Quilombola Federal"
+     },
+     {
+      "area_restricao": "Unidade de Conservação"
+     }
+    ]
+   },
+   {
+    "id_projeto_investimento": "154131.29-92",
+    "projeto_estruturante": null,
+    "desc_nome": "IMPLANTACAO UBSREFORMA",
+    "nr_cep": "44007-340",
+    "desc_endereco": "RUA JUSSARA",
+    "desc_projeto": "IMPLANTACAO UBSREFORMA",
+    "desc_funcao_social": "IMPLANTACAO UBSREFORMA",
+    "desc_meta_global": "IMPLANTACAO UBSREFORMA",
+    "dt_inicial_prevista": "2013-04-30",
+    "dt_final_prevista": "2013-04-30",
+    "dt_cadastro": "2026-09-22",
+    "ano_cadastro": 2026,
+    "natureza_intervencao": "Obra",
+    "id_natureza_intervencao": 2,
+    "especie_intervencao": "Construção",
+    "id_especie_intervencao": 1,
+    "situacao": "Cadastrada",
+    "uf_principal": "BA",
+    "organizacao_resp": "FUNDO NACIONAL DE SAUDE",
+    "cnpj_organizacao_resp": "00530493000171",
+    "populacao_beneficiada": null,
+    "desc_populacao_beneficiada": null,
+    "qtd_empregos_gerados": null,
+    "ind_bim": null,
+    "dt_inicial_efetiva": null,
+    "dt_final_efetiva": null,
+    "obs_pertinentes_intervencao": null,
+    "sistema_resp": "SISMOB",
+    "possui_estudo_viabilidade": "NÃO",
+    "repassadores": [
+     {
+      "organizacao_repassador": "FUNDO NACIONAL DE SAUDE",
+      "cnpj_repassador": "00530493000171"
+     }
+    ],
+    "tomadores": [
+     {
+      "organizacao_tomador": "FUNDO MUNICIPAL DE SAUDE DE FEIRA DE SANTANA",
+      "cnpj_tomador": "08576590000107"
+     }
+    ],
+    "executores": [
+     {
+      "organizacao_executor": "FUNDO MUNICIPAL DE SAUDE DE FEIRA DE SANTANA",
+      "cnpj_executor": "08576590000107"
+     }
+    ],
+    "investimentos_previstos": [
+     {
+      "vl_investimento_previsto": 90256.14,
+      "desc_nome_fonte_recurso": "Federal"
+     }
+    ],
+    "ppas": [],
+    "eixos_tipos": [
+     {
+      "eixo": "Administrativo",
+      "id_eixo": 1,
+      "tipo": "Saúde",
+      "id_tipo": 4,
+      "subtipo": "UBS",
+      "id_subtipo": 10
+     }
+    ],
+    "fotos": [],
+    "pins": [
+     {
+      "pin": "POINT (-38.97739738225937 -12.267709912915398)",
+      "latitude": "-12.267709912915398",
+      "longitude": "-38.97739738225937"
+     }
+    ],
+    "areas_restricao": []
+   },
+   {
+    "id_projeto_investimento": "83664.29-38",
+    "projeto_estruturante": "NÃO",
+    "desc_nome": "PAC 2 - Construção de Quadra Escolar Coberta 001/2013 - Planalto - BA",
+    "nr_cep": null,
+    "desc_endereco": null,
+    "desc_projeto": "PAC 2 - Construção de Quadra Escolar Coberta 001/2013 - Planalto - BA Tipo de Obra",
+    "desc_funcao_social": "PAC 2 - Construção de Quadra Escolar Coberta 001/2013 - Planalto - BA",
+    "desc_meta_global": "Quadra Escolar Coberta com Vestiário",
+    "dt_inicial_prevista": "2016-10-27",
+    "dt_final_prevista": "2021-03-31",
+    "dt_cadastro": "2025-07-27",
+    "ano_cadastro": 2025,
+    "natureza_intervencao": "Obra",
+    "id_natureza_intervencao": 2,
+    "especie_intervencao": "Reforma",
+    "id_especie_intervencao": 3,
+    "situacao": "Concluída",
+    "uf_principal": "BA",
+    "organizacao_resp": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+    "cnpj_organizacao_resp": "00378257000262",
+    "populacao_beneficiada": null,
+    "desc_populacao_beneficiada": "Descrição população beneficiada",
+    "qtd_empregos_gerados": null,
+    "ind_bim": 0,
+    "dt_inicial_efetiva": null,
+    "dt_final_efetiva": null,
+    "obs_pertinentes_intervencao": "Informações Obras Fundo Nacional de Desenvolvimento da Educação",
+    "sistema_resp": "SIMEC-FNDE",
+    "possui_estudo_viabilidade": "SIM",
+    "repassadores": [],
+    "tomadores": [],
+    "executores": [
+     {
+      "organizacao_executor": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+      "cnpj_executor": "00378257000262"
+     }
+    ],
+    "investimentos_previstos": [
+     {
+      "vl_investimento_previsto": 0.01,
+      "desc_nome_fonte_recurso": "Federal"
+     }
+    ],
+    "ppas": [],
+    "eixos_tipos": [
+     {
+      "eixo": "Econômico",
+      "id_eixo": 3,
+      "tipo": "Infraestrutura Hídrica, Portos, Hidrovia",
+      "id_tipo": 22,
+      "subtipo": "Dragagem, Derrocamento e Associações",
+      "id_subtipo": 36
+     }
+    ],
+    "fotos": [],
+    "pins": [
+     {
+      "pin": "POINT (-38.51083 -12.97111)",
+      "latitude": "-12.97111",
+      "longitude": "-38.51083"
+     }
+    ],
+    "areas_restricao": [
+     {
+      "area_restricao": "Unidade de Conservação"
+     },
+     {
+      "area_restricao": "Território Quilombola Federal"
+     }
+    ]
+   },
+   {
+    "id_projeto_investimento": "70027.29-71",
+    "projeto_estruturante": "NÃO",
+    "desc_nome": "Riacho das Pedrinhas - Creche",
+    "nr_cep": null,
+    "desc_endereco": null,
+    "desc_projeto": "Riacho das Pedrinhas - Creche Escola de Educação Infantil Tipo C",
+    "desc_funcao_social": "Riacho das Pedrinhas - Creche",
+    "desc_meta_global": "Escola de Educação Infantil Tipo C",
+    "dt_inicial_prevista": "2015-07-20",
+    "dt_final_prevista": "2015-12-17",
+    "dt_cadastro": "2025-07-24",
+    "ano_cadastro": 2025,
+    "natureza_intervencao": "Obra",
+    "id_natureza_intervencao": 2,
+    "especie_intervencao": "Reforma",
+    "id_especie_intervencao": 3,
+    "situacao": "Concluída",
+    "uf_principal": "BA",
+    "organizacao_resp": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+    "cnpj_organizacao_resp": "00378257000262",
+    "populacao_beneficiada": null,
+    "desc_populacao_beneficiada": null,
+    "qtd_empregos_gerados": null,
+    "ind_bim": null,
+    "dt_inicial_efetiva": null,
+    "dt_final_efetiva": null,
+    "obs_pertinentes_intervencao": null,
+    "sistema_resp": "SIMEC-FNDE",
+    "possui_estudo_viabilidade": "SIM",
+    "repassadores": [],
+    "tomadores": [],
+    "executores": [
+     {
+      "organizacao_executor": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+      "cnpj_executor": "00378257000262"
+     }
+    ],
+    "investimentos_previstos": [
+     {
+      "vl_investimento_previsto": 0.01,
+      "desc_nome_fonte_recurso": "Federal"
+     }
+    ],
+    "ppas": [],
+    "eixos_tipos": [
+     {
+      "eixo": "Econômico",
+      "id_eixo": 3,
+      "tipo": "Infraestrutura Hídrica, Portos, Hidrovia",
+      "id_tipo": 22,
+      "subtipo": "Dragagem, Derrocamento e Associações",
+      "id_subtipo": 36
+     }
+    ],
+    "fotos": [],
+    "pins": [
+     {
+      "pin": "POINT (-38.51083 -12.97111)",
+      "latitude": "-12.97111",
+      "longitude": "-38.51083"
+     }
+    ],
+    "areas_restricao": [
+     {
+      "area_restricao": "Unidade de Conservação"
+     },
+     {
+      "area_restricao": "Território Quilombola Federal"
+     }
+    ]
+   },
+   {
+    "id_projeto_investimento": "138906.29-93",
+    "projeto_estruturante": "NÃO",
+    "desc_nome": "Creche Cabeceira da Jibóia - Vitória da Conquista - BA",
+    "nr_cep": null,
+    "desc_endereco": null,
+    "desc_projeto": "Creche Cabeceira da Jibóia - Vitória da Conquista - BA Tipo de Obra",
+    "desc_funcao_social": "Creche Cabeceira da Jibóia - Vitória da Conquista - BA",
+    "desc_meta_global": "Creche Pré-Escola - Tipo 2",
+    "dt_inicial_prevista": "2026-01-05",
+    "dt_final_prevista": "2027-01-05",
+    "dt_cadastro": "2026-07-30",
+    "ano_cadastro": 2026,
+    "natureza_intervencao": "Obra",
+    "id_natureza_intervencao": 2,
+    "especie_intervencao": "Reforma",
+    "id_especie_intervencao": 3,
+    "situacao": "Cadastrada",
+    "uf_principal": "BA",
+    "organizacao_resp": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+    "cnpj_organizacao_resp": "00378257000262",
+    "populacao_beneficiada": null,
+    "desc_populacao_beneficiada": "Descrição população beneficiada",
+    "qtd_empregos_gerados": null,
+    "ind_bim": 0,
+    "dt_inicial_efetiva": null,
+    "dt_final_efetiva": null,
+    "obs_pertinentes_intervencao": "Informações Obras Fundo Nacional de Desenvolvimento da Educação",
+    "sistema_resp": "SIMEC-FNDE",
+    "possui_estudo_viabilidade": "SIM",
+    "repassadores": [],
+    "tomadores": [],
+    "executores": [
+     {
+      "organizacao_executor": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+      "cnpj_executor": "00378257000262"
+     }
+    ],
+    "investimentos_previstos": [
+     {
+      "vl_investimento_previsto": 0.01,
+      "desc_nome_fonte_recurso": "Federal"
+     }
+    ],
+    "ppas": [],
+    "eixos_tipos": [
+     {
+      "eixo": "Econômico",
+      "id_eixo": 3,
+      "tipo": "Infraestrutura Hídrica, Portos, Hidrovia",
+      "id_tipo": 22,
+      "subtipo": "Dragagem, Derrocamento e Associações",
+      "id_subtipo": 36
+     }
+    ],
+    "fotos": [],
+    "pins": [
+     {
+      "pin": "POINT (-38.51083 -12.97111)",
+      "latitude": "-12.97111",
+      "longitude": "-38.51083"
+     }
+    ],
+    "areas_restricao": [
+     {
+      "area_restricao": "Território Quilombola Federal"
+     },
+     {
+      "area_restricao": "Unidade de Conservação"
+     }
+    ]
+   },
+   {
+    "id_projeto_investimento": "76909.29-08",
+    "projeto_estruturante": "NÃO",
+    "desc_nome": "NOVA PARAÍSO",
+    "nr_cep": null,
+    "desc_endereco": null,
+    "desc_projeto": "NOVA PARAÍSO Tipo de Obra",
+    "desc_funcao_social": "NOVA PARAÍSO",
+    "desc_meta_global": "Escola 4 Salas",
+    "dt_inicial_prevista": "2013-06-06",
+    "dt_final_prevista": "2014-12-05",
+    "dt_cadastro": "2025-07-25",
+    "ano_cadastro": 2025,
+    "natureza_intervencao": "Obra",
+    "id_natureza_intervencao": 2,
+    "especie_intervencao": "Reforma",
+    "id_especie_intervencao": 3,
+    "situacao": "Concluída",
+    "uf_principal": "BA",
+    "organizacao_resp": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+    "cnpj_organizacao_resp": "00378257000262",
+    "populacao_beneficiada": null,
+    "desc_populacao_beneficiada": "Descrição população beneficiada",
+    "qtd_empregos_gerados": null,
+    "ind_bim": 0,
+    "dt_inicial_efetiva": null,
+    "dt_final_efetiva": null,
+    "obs_pertinentes_intervencao": "Informações Obras Fundo Nacional de Desenvolvimento da Educação",
+    "sistema_resp": "SIMEC-FNDE",
+    "possui_estudo_viabilidade": "SIM",
+    "repassadores": [],
+    "tomadores": [],
+    "executores": [
+     {
+      "organizacao_executor": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+      "cnpj_executor": "00378257000262"
+     }
+    ],
+    "investimentos_previstos": [
+     {
+      "vl_investimento_previsto": 0.01,
+      "desc_nome_fonte_recurso": "Federal"
+     }
+    ],
+    "ppas": [],
+    "eixos_tipos": [
+     {
+      "eixo": "Econômico",
+      "id_eixo": 3,
+      "tipo": "Infraestrutura Hídrica, Portos, Hidrovia",
+      "id_tipo": 22,
+      "subtipo": "Dragagem, Derrocamento e Associações",
+      "id_subtipo": 36
+     }
+    ],
+    "fotos": [],
+    "pins": [
+     {
+      "pin": "POINT (-38.51083 -12.97111)",
+      "latitude": "-12.97111",
+      "longitude": "-38.51083"
+     }
+    ],
+    "areas_restricao": [
+     {
+      "area_restricao": "Território Quilombola Federal"
+     },
+     {
+      "area_restricao": "Unidade de Conservação"
+     }
+    ]
+   },
+   {
+    "id_projeto_investimento": "66342.29-43",
+    "projeto_estruturante": "NÃO",
+    "desc_nome": "806075 - C Luis Rogério de Souza - Reforma - Camamu/BA",
+    "nr_cep": null,
+    "desc_endereco": null,
+    "desc_projeto": "806075 - C Luis Rogério de Souza - Reforma - Camamu/BA Tipo de Obra",
+    "desc_funcao_social": "806075 - C Luis Rogério de Souza - Reforma - Camamu/BA",
+    "desc_meta_global": "Reforma",
+    "dt_inicial_prevista": "2008-12-31",
+    "dt_final_prevista": "2010-12-04",
+    "dt_cadastro": "2025-07-23",
+    "ano_cadastro": 2025,
+    "natureza_intervencao": "Obra",
+    "id_natureza_intervencao": 2,
+    "especie_intervencao": "Reforma",
+    "id_especie_intervencao": 3,
+    "situacao": "Concluída",
+    "uf_principal": "BA",
+    "organizacao_resp": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+    "cnpj_organizacao_resp": "00378257000262",
+    "populacao_beneficiada": null,
+    "desc_populacao_beneficiada": "Descrição população beneficiada",
+    "qtd_empregos_gerados": null,
+    "ind_bim": 0,
+    "dt_inicial_efetiva": null,
+    "dt_final_efetiva": null,
+    "obs_pertinentes_intervencao": "Informações Obras Fundo Nacional de Desenvolvimento da Educação",
+    "sistema_resp": "SIMEC-FNDE",
+    "possui_estudo_viabilidade": "SIM",
+    "repassadores": [],
+    "tomadores": [],
+    "executores": [
+     {
+      "organizacao_executor": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+      "cnpj_executor": "00378257000262"
+     }
+    ],
+    "investimentos_previstos": [
+     {
+      "vl_investimento_previsto": 17834819.75,
+      "desc_nome_fonte_recurso": "Federal"
+     }
+    ],
+    "ppas": [],
+    "eixos_tipos": [
+     {
+      "eixo": "Econômico",
+      "id_eixo": 3,
+      "tipo": "Infraestrutura Hídrica, Portos, Hidrovia",
+      "id_tipo": 22,
+      "subtipo": "Dragagem, Derrocamento e Associações",
+      "id_subtipo": 36
+     }
+    ],
+    "fotos": [],
+    "pins": [
+     {
+      "pin": "POINT (-38.51083 -12.97111)",
+      "latitude": "-12.97111",
+      "longitude": "-38.51083"
+     }
+    ],
+    "areas_restricao": [
+     {
+      "area_restricao": "Unidade de Conservação"
+     },
+     {
+      "area_restricao": "Território Quilombola Federal"
+     }
+    ]
+   },
+   {
+    "id_projeto_investimento": "81200.29-88",
+    "projeto_estruturante": "NÃO",
+    "desc_nome": "PAC 2 - Cobertura de Quadra Escolar 001 - Várzea Nova - BA",
+    "nr_cep": null,
+    "desc_endereco": null,
+    "desc_projeto": "PAC 2 - Cobertura de Quadra Escolar 001 - Várzea Nova - BA Cobertura de Quadra Escolar Pequena",
+    "desc_funcao_social": "PAC 2 - Cobertura de Quadra Escolar 001 - Várzea Nova - BA",
+    "desc_meta_global": "Cobertura de Quadra Escolar Pequena",
+    "dt_inicial_prevista": "2014-06-10",
+    "dt_final_prevista": "2016-12-29",
+    "dt_cadastro": "2025-07-26",
+    "ano_cadastro": 2025,
+    "natureza_intervencao": "Obra",
+    "id_natureza_intervencao": 2,
+    "especie_intervencao": "Reforma",
+    "id_especie_intervencao": 3,
+    "situacao": "Concluída",
+    "uf_principal": "BA",
+    "organizacao_resp": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+    "cnpj_organizacao_resp": "00378257000262",
+    "populacao_beneficiada": null,
+    "desc_populacao_beneficiada": null,
+    "qtd_empregos_gerados": null,
+    "ind_bim": null,
+    "dt_inicial_efetiva": null,
+    "dt_final_efetiva": null,
+    "obs_pertinentes_intervencao": null,
+    "sistema_resp": "SIMEC-FNDE",
+    "possui_estudo_viabilidade": "SIM",
+    "repassadores": [],
+    "tomadores": [],
+    "executores": [
+     {
+      "organizacao_executor": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+      "cnpj_executor": "00378257000262"
+     }
+    ],
+    "investimentos_previstos": [
+     {
+      "vl_investimento_previsto": 0.01,
+      "desc_nome_fonte_recurso": "Federal"
+     }
+    ],
+    "ppas": [],
+    "eixos_tipos": [
+     {
+      "eixo": "Econômico",
+      "id_eixo": 3,
+      "tipo": "Infraestrutura Hídrica, Portos, Hidrovia",
+      "id_tipo": 22,
+      "subtipo": "Dragagem, Derrocamento e Associações",
+      "id_subtipo": 36
+     }
+    ],
+    "fotos": [],
+    "pins": [
+     {
+      "pin": "POINT (-38.51083 -12.97111)",
+      "latitude": "-12.97111",
+      "longitude": "-38.51083"
+     }
+    ],
+    "areas_restricao": [
+     {
+      "area_restricao": "Território Quilombola Federal"
+     },
+     {
+      "area_restricao": "Unidade de Conservação"
+     }
+    ]
+   },
+   {
+    "id_projeto_investimento": "102006.29-31",
+    "projeto_estruturante": null,
+    "desc_nome": "05 00171/2007",
+    "nr_cep": "70040-902",
+    "desc_endereco": "BR-030",
+    "desc_projeto": "manuntenção rodoviária (conservação/recuperação) na rodovia br-030/ba, trecho: div. ba/mg - campinho, subtrecho: entr. br-116/ba - entr. br-101/ba (aurelio leal), seg: km 470,3 - km 607,50. extensão 137,20km",
+    "desc_funcao_social": "Preservar vidas e promover o desenvolvimento sustentável do país priorizando a segurança, as boas condições de trafegabilidade e a otimização da logística dos transportes, elevando assim o nível de serviço das vias.",
+    "desc_meta_global": "Supervisão de 137.2000 km.",
+    "dt_inicial_prevista": "2007-07-12",
+    "dt_final_prevista": "2009-07-12",
+    "dt_cadastro": "2025-11-13",
+    "ano_cadastro": 2025,
+    "natureza_intervencao": "Obra",
+    "id_natureza_intervencao": 2,
+    "especie_intervencao": "Construção",
+    "id_especie_intervencao": 1,
+    "situacao": "Cancelada",
+    "uf_principal": "BA",
+    "organizacao_resp": "DEPARTAMENTO NACIONAL DE INFRAESTRUTURA DE TRANSPORTES",
+    "cnpj_organizacao_resp": "04892707000100",
+    "populacao_beneficiada": null,
+    "desc_populacao_beneficiada": null,
+    "qtd_empregos_gerados": null,
+    "ind_bim": null,
+    "dt_inicial_efetiva": "2007-07-12",
+    "dt_final_efetiva": null,
+    "obs_pertinentes_intervencao": null,
+    "sistema_resp": "SUPRA",
+    "possui_estudo_viabilidade": "NÃO",
+    "repassadores": [],
+    "tomadores": [
+     {
+      "organizacao_tomador": "DEPARTAMENTO NACIONAL DE INFRAESTRUTURA DE TRANSPORTES",
+      "cnpj_tomador": "04892707000100"
+     }
+    ],
+    "executores": [
+     {
+      "organizacao_executor": "DEPARTAMENTO NACIONAL DE INFRAESTRUTURA DE TRANSPORTES",
+      "cnpj_executor": "04892707000100"
+     }
+    ],
+    "investimentos_previstos": [
+     {
+      "vl_investimento_previsto": 3982485.05,
+      "desc_nome_fonte_recurso": "Federal"
+     }
+    ],
+    "ppas": [
+     {
+      "tipo_ppa": "Federal",
+      "desc_ppa": "PPA 2020/2023"
+     }
+    ],
+    "eixos_tipos": [
+     {
+      "eixo": "Econômico",
+      "id_eixo": 3,
+      "tipo": "Rodovia",
+      "id_tipo": 25,
+      "subtipo": "Pavimentação",
+      "id_subtipo": 58
+     }
+    ],
+    "fotos": [],
+    "pins": [
+     {
+      "pin": "POINT (-38.5124 -12.9704)",
+      "latitude": "-12.9704",
+      "longitude": "-38.5124"
+     }
+    ],
+    "areas_restricao": [
+     {
+      "area_restricao": "Território Quilombola Federal"
+     },
+     {
+      "area_restricao": "Unidade de Conservação"
+     }
+    ]
+   },
+   {
+    "id_projeto_investimento": "67130.29-06",
+    "projeto_estruturante": "NÃO",
+    "desc_nome": "657752 - Espaço Educativo Urbano II - 04 Salas - - Construção - Irecê/BA",
+    "nr_cep": null,
+    "desc_endereco": null,
+    "desc_projeto": "657752 - Espaço Educativo Urbano II - 04 Salas - - Construção - Irecê/BA Tipo de Obra",
+    "desc_funcao_social": "657752 - Espaço Educativo Urbano II - 04 Salas - - Construção - Irecê/BA",
+    "desc_meta_global": "Escola 4 Salas",
+    "dt_inicial_prevista": "2012-07-18",
+    "dt_final_prevista": "2018-10-12",
+    "dt_cadastro": "2025-07-23",
+    "ano_cadastro": 2025,
+    "natureza_intervencao": "Obra",
+    "id_natureza_intervencao": 2,
+    "especie_intervencao": "Reforma",
+    "id_especie_intervencao": 3,
+    "situacao": "Concluída",
+    "uf_principal": "BA",
+    "organizacao_resp": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+    "cnpj_organizacao_resp": "00378257000262",
+    "populacao_beneficiada": null,
+    "desc_populacao_beneficiada": "Descrição população beneficiada",
+    "qtd_empregos_gerados": null,
+    "ind_bim": 0,
+    "dt_inicial_efetiva": null,
+    "dt_final_efetiva": null,
+    "obs_pertinentes_intervencao": "Informações Obras Fundo Nacional de Desenvolvimento da Educação",
+    "sistema_resp": "SIMEC-FNDE",
+    "possui_estudo_viabilidade": "SIM",
+    "repassadores": [],
+    "tomadores": [],
+    "executores": [
+     {
+      "organizacao_executor": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+      "cnpj_executor": "00378257000262"
+     }
+    ],
+    "investimentos_previstos": [
+     {
+      "vl_investimento_previsto": 8067708.02,
+      "desc_nome_fonte_recurso": "Federal"
+     }
+    ],
+    "ppas": [],
+    "eixos_tipos": [
+     {
+      "eixo": "Econômico",
+      "id_eixo": 3,
+      "tipo": "Infraestrutura Hídrica, Portos, Hidrovia",
+      "id_tipo": 22,
+      "subtipo": "Dragagem, Derrocamento e Associações",
+      "id_subtipo": 36
+     }
+    ],
+    "fotos": [],
+    "pins": [
+     {
+      "pin": "POINT (-38.51083 -12.97111)",
+      "latitude": "-12.97111",
+      "longitude": "-38.51083"
+     }
+    ],
+    "areas_restricao": [
+     {
+      "area_restricao": "Território Quilombola Federal"
+     },
+     {
+      "area_restricao": "Unidade de Conservação"
+     }
+    ]
+   },
+   {
+    "id_projeto_investimento": "66178.29-17",
+    "projeto_estruturante": "NÃO",
+    "desc_nome": "806076 - Espaço Educativo Urbano II - 06 Salas - - Construção - Alagoinhas/BA",
+    "nr_cep": null,
+    "desc_endereco": null,
+    "desc_projeto": "806076 - Espaço Educativo Urbano II - 06 Salas - - Construção - Alagoinhas/BA Tipo de Obra",
+    "desc_funcao_social": "806076 - Espaço Educativo Urbano II - 06 Salas - - Construção - Alagoinhas/BA",
+    "desc_meta_global": "Escola 6 Salas",
+    "dt_inicial_prevista": "2009-04-13",
+    "dt_final_prevista": "2010-12-31",
+    "dt_cadastro": "2025-07-23",
+    "ano_cadastro": 2025,
+    "natureza_intervencao": "Obra",
+    "id_natureza_intervencao": 2,
+    "especie_intervencao": "Reforma",
+    "id_especie_intervencao": 3,
+    "situacao": "Concluída",
+    "uf_principal": "BA",
+    "organizacao_resp": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+    "cnpj_organizacao_resp": "00378257000262",
+    "populacao_beneficiada": null,
+    "desc_populacao_beneficiada": "Descrição população beneficiada",
+    "qtd_empregos_gerados": null,
+    "ind_bim": 0,
+    "dt_inicial_efetiva": null,
+    "dt_final_efetiva": null,
+    "obs_pertinentes_intervencao": "Informações Obras Fundo Nacional de Desenvolvimento da Educação",
+    "sistema_resp": "SIMEC-FNDE",
+    "possui_estudo_viabilidade": "SIM",
+    "repassadores": [],
+    "tomadores": [],
+    "executores": [
+     {
+      "organizacao_executor": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+      "cnpj_executor": "00378257000262"
+     }
+    ],
+    "investimentos_previstos": [
+     {
+      "vl_investimento_previsto": 24898500.0,
+      "desc_nome_fonte_recurso": "Federal"
+     }
+    ],
+    "ppas": [],
+    "eixos_tipos": [
+     {
+      "eixo": "Econômico",
+      "id_eixo": 3,
+      "tipo": "Infraestrutura Hídrica, Portos, Hidrovia",
+      "id_tipo": 22,
+      "subtipo": "Dragagem, Derrocamento e Associações",
+      "id_subtipo": 36
+     }
+    ],
+    "fotos": [],
+    "pins": [
+     {
+      "pin": "POINT (-38.51083 -12.97111)",
+      "latitude": "-12.97111",
+      "longitude": "-38.51083"
+     }
+    ],
+    "areas_restricao": [
+     {
+      "area_restricao": "Unidade de Conservação"
+     },
+     {
+      "area_restricao": "Território Quilombola Federal"
+     }
+    ]
+   },
+   {
+    "id_projeto_investimento": "92314.29-08",
+    "projeto_estruturante": null,
+    "desc_nome": "Construção da Creche de Educação Infantil Porto Seco Pirajá",
+    "nr_cep": null,
+    "desc_endereco": null,
+    "desc_projeto": "Construção da Creche de Educação Infantil Porto Seco Pirajá - FNDE - Creche Tipo 2",
+    "desc_funcao_social": "A construção da nova creche irá beneficiar 196 alunos ou crianças,das séries creche 1 (berçário) a pré escola, em turno integral. O terreno escolhido para crecheou escola de educação infantil está próximo à comunidade do bairro de Porto Seco Pirajá.- Creche 1( berçários) - 24 crianças em 2 salas ( 12 por sala)- Creche 2 - 32 crianças em 2 salas (16 por sala)- Creche 3 - 40 crianças em 2 salas (20 por sala)- Pré escola - 100 crianças em 4 salas (25 por sala)- TOTAL: 196 crianças. Atualmente o Município de Salvador possui 272 alunos ou crianças sem atendimento na região de Porto Seco Pirajá, conforme dados. Atendimento às metas estabelecidas no Plano Nacional de Educação – PNE, universalizar educação infantil na pré-escola para as crianças de 4 (quatro) a 5 (cinco) anos de idade e ampliar a oferta em creches de forma a atender, no mínimo, 50% (cinquenta por cento) das crianças de até 3 (três) anos, pelo Município de Salvador.",
+    "desc_meta_global": "Construção da Creche de Educação Infantil Porto Seco Pirajá - FNDE - Creche Tipo 2",
+    "dt_inicial_prevista": "2025-12-09",
+    "dt_final_prevista": "2028-09-09",
+    "dt_cadastro": "2025-08-26",
+    "ano_cadastro": 2025,
+    "natureza_intervencao": "Obra",
+    "id_natureza_intervencao": 2,
+    "especie_intervencao": "Construção",
+    "id_especie_intervencao": 1,
+    "situacao": "Cadastrada",
+    "uf_principal": "BA",
+    "organizacao_resp": "MINISTERIO DA ECONOMIA",
+    "cnpj_organizacao_resp": null,
+    "populacao_beneficiada": null,
+    "desc_populacao_beneficiada": null,
+    "qtd_empregos_gerados": null,
+    "ind_bim": 1,
+    "dt_inicial_efetiva": null,
+    "dt_final_efetiva": null,
+    "obs_pertinentes_intervencao": null,
+    "sistema_resp": "Transferegov.br",
+    "possui_estudo_viabilidade": "NÃO",
+    "repassadores": [
+     {
+      "organizacao_repassador": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+      "cnpj_repassador": "00378257000262"
+     }
+    ],
+    "tomadores": [],
+    "executores": [
+     {
+      "organizacao_executor": "MUNICIPIO DE SALVADOR",
+      "cnpj_executor": "13927801000149"
+     }
+    ],
+    "investimentos_previstos": [
+     {
+      "vl_investimento_previsto": 3906295.44,
+      "desc_nome_fonte_recurso": "Federal"
+     }
+    ],
+    "ppas": [
+     {
+      "tipo_ppa": "Municipal",
+      "desc_ppa": "A proposta de construção da Creche e Pré-Escola de Educação Infantil Porto Seco Pirajá está alinhada à Meta 1 do Plano Nacional de Educação (PNE), que prevê a universalização da pré-escola para crianças de 4 e 5 anos e a ampliação da oferta em creches para atender crianças de 0 a 3 anos. Também está vinculada ao Plano Municipal de Educação de Salvador e ao PPA Municipal que prevê melhorar continuadamente a qualidade do ensino e assegurar o acesso pleno à educação pública desde a pré-escola, oferecendo instalações apropriadas e com recursos docentes e tecnológicos sempre atualizados. Desta forma, priorizando a ampliação de vagas na educação infantil como medida para reduzir a demanda reprimida e garantir o direito à educação desde os primeiros anos de vida.Obs: O PPA está em elaboração para o período 2026-2029"
+     }
+    ],
+    "eixos_tipos": [
+     {
+      "eixo": "Social",
+      "id_eixo": 4,
+      "tipo": "Educação",
+      "id_tipo": 46,
+      "subtipo": "Educação",
+      "id_subtipo": 84
+     }
+    ],
+    "fotos": [],
+    "pins": [
+     {
+      "pin": "POINT (-38.45789 -12.91229)",
+      "latitude": "-12.91229",
+      "longitude": "-38.45789"
+     }
+    ],
+    "areas_restricao": [
+     {
+      "area_restricao": "Território Quilombola Federal"
+     },
+     {
+      "area_restricao": "Unidade de Conservação"
+     }
+    ]
+   },
+   {
+    "id_projeto_investimento": "134097.29-68",
+    "projeto_estruturante": "NÃO",
+    "desc_nome": "CRECHE SEDE",
+    "nr_cep": null,
+    "desc_endereco": null,
+    "desc_projeto": "CRECHE SEDE Tipo de Obra",
+    "desc_funcao_social": "CRECHE SEDE",
+    "desc_meta_global": "Creche Pré-Escola - Tipo 1",
+    "dt_inicial_prevista": "2025-10-10",
+    "dt_final_prevista": "2026-10-10",
+    "dt_cadastro": "2026-05-26",
+    "ano_cadastro": 2026,
+    "natureza_intervencao": "Obra",
+    "id_natureza_intervencao": 2,
+    "especie_intervencao": "Reforma",
+    "id_especie_intervencao": 3,
+    "situacao": "Cadastrada",
+    "uf_principal": "BA",
+    "organizacao_resp": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+    "cnpj_organizacao_resp": "00378257000262",
+    "populacao_beneficiada": null,
+    "desc_populacao_beneficiada": "Descrição população beneficiada",
+    "qtd_empregos_gerados": null,
+    "ind_bim": 0,
+    "dt_inicial_efetiva": null,
+    "dt_final_efetiva": null,
+    "obs_pertinentes_intervencao": "Informações Obras Fundo Nacional de Desenvolvimento da Educação",
+    "sistema_resp": "SIMEC-FNDE",
+    "possui_estudo_viabilidade": "SIM",
+    "repassadores": [],
+    "tomadores": [],
+    "executores": [
+     {
+      "organizacao_executor": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
+      "cnpj_executor": "00378257000262"
+     }
+    ],
+    "investimentos_previstos": [
+     {
+      "vl_investimento_previsto": 0.01,
+      "desc_nome_fonte_recurso": "Federal"
+     }
+    ],
+    "ppas": [],
+    "eixos_tipos": [
+     {
+      "eixo": "Econômico",
+      "id_eixo": 3,
+      "tipo": "Infraestrutura Hídrica, Portos, Hidrovia",
+      "id_tipo": 22,
+      "subtipo": "Dragagem, Derrocamento e Associações",
+      "id_subtipo": 36
+     }
+    ],
+    "fotos": [],
+    "pins": [
+     {
+      "pin": "POINT (-38.51083 -12.97111)",
+      "latitude": "-12.97111",
+      "longitude": "-38.51083"
+     }
+    ],
+    "areas_restricao": [
+     {
+      "area_restricao": "Território Quilombola Federal"
+     },
+     {
+      "area_restricao": "Unidade de Conservação"
+     }
+    ]
+   },
+   {
+    "id_projeto_investimento": "60132.29-45",
+    "projeto_estruturante": null,
+    "desc_nome": "PRAÇA ARENA BEACH",
+    "nr_cep": null,
+    "desc_endereco": null,
+    "desc_projeto": "Construção de Centro de comercialização de produtos gastronômicos e artesanatos com banheiros e vestiários públicos na  sede do Município de Mucuri/BA.",
+    "desc_funcao_social": "Turistas e visitantes regionais e nacionais que frequentam a orla para lazer; população residente que utiliza a orla para prática de esportes, lazer e convivência; comerciantes locais;\tArtesãos Locais.. A situação atual da Orla de Mucuri apresenta desorganização do comércio informal, ausência de apoio sanitário; não possui lugar próprio para acomodar a culinária para uma gastronomia de qualidade. Os artesão não tem onde expor suas artes não obtendo o reconhecimento e valorização merecido.. Valorizar a orla central com equipamentos de uso turístico;Criar área segura e acessível para crianças e famílias;Estimular o comércio e atividades turísticas na região;Aumentar o fluxo e permanência de turistas;",
+    "desc_meta_global": "Construção de Centro de comercialização de produtos gastronômicos e artesanatos com banheiros e vestiários públicos na  sede do Município de Mucuri/BA.",
+    "dt_inicial_prevista": "2025-05-29",
+    "dt_final_prevista": "2027-05-29",
+    "dt_cadastro": "2025-05-29",
+    "ano_cadastro": 2025,
+    "natureza_intervencao": "Obra",
+    "id_natureza_intervencao": 2,
+    "especie_intervencao": "Construção",
+    "id_especie_intervencao": 1,
+    "situacao": "Cadastrada",
+    "uf_principal": "BA",
+    "organizacao_resp": "MINISTERIO DA ECONOMIA",
+    "cnpj_organizacao_resp": null,
+    "populacao_beneficiada": 35000,
+    "desc_populacao_beneficiada": "População desprovida de infraestrutura.",
+    "qtd_empregos_gerados": 20,
+    "ind_bim": 0,
+    "dt_inicial_efetiva": null,
+    "dt_final_efetiva": null,
+    "obs_pertinentes_intervencao": null,
+    "sistema_resp": "Transferegov.br",
+    "possui_estudo_viabilidade": "NÃO",
+    "repassadores": [
+     {
+      "organizacao_repassador": "MINISTÉRIO DO TURISMO",
+      "cnpj_repassador": "05457283000119"
+     }
+    ],
+    "tomadores": [],
+    "executores": [
+     {
+      "organizacao_executor": "MUNICIPIO DE MUCURI",
+      "cnpj_executor": "13761705000173"
+     }
+    ],
+    "investimentos_previstos": [
+     {
+      "vl_investimento_previsto": 1361000.0,
+      "desc_nome_fonte_recurso": "Federal"
+     }
+    ],
+    "ppas": [],
+    "eixos_tipos": [
+     {
+      "eixo": "Social",
+      "id_eixo": 4,
+      "tipo": "Infraestrutura Urbana e Mobilidade",
+      "id_tipo": 37,
+      "subtipo": "Urbanização",
+      "id_subtipo": 75
+     }
+    ],
+    "fotos": [],
+    "pins": [
+     {
+      "pin": "POINT (-39.32388 -18.0451)",
+      "latitude": "-18.0451",
+      "longitude": "-39.32388"
+     }
+    ],
+    "areas_restricao": []
+   }
+  ]
+ }
+}

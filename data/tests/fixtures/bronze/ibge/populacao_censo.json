@@ -1,0 +1,57 @@
+{
+ "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709/periodos/2022/variaveis/93?localidades=N6[N3[29]]",
+ "coletado_em": "2026-12-20T03:04:58.421249+00:00",
+ "payload": [
+  {
+   "id": "93",
+   "variavel": "População residente",
+   "unidade": "Pessoas",
+   "resultados": [
+    {
+     "classificacoes": [],
+     "series": [
+      {
+       "localidade": {
+        "id": "2910800",
+        "nivel": {
+         "id": "N6",
+         "nome": "Município"
+        },
+        "nome": "Feira de Santana - BA"
+       },
+       "serie": {
+        "2022": "616272"
+       }
+      },
+      {
+       "localidade": {
+        "id": "2927408",
+        "nivel": {
+         "id": "N6",
+         "nome": "Município"
+        },
+        "nome": "Salvador - BA"
+       },
+       "serie": {
+        "2022": "2417678"
+       }
+      },
+      {
+       "localidade": {
+        "id": "2922250",
+        "nivel": {
+         "id": "N6",
+         "nome": "Município"
+        },
+        "nome": "Muquém do São Francisco - BA"
+       },
+       "serie": {
+        "2022": "10443"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -72,4 +72,16 @@ Os testes cobrem a API HTTP, as ferramentas, valores por habitante, casos sem da
 
 Os números demonstram somente o fluxo do protótipo. A revisão das respostas do modelo requer uma chave NVIDIA válida.
 
+## Pipeline de dados
+
+A pasta `data/` coleta dados reais da Bahia (2023–2025) de quatro fontes: IBGE, Siconfi, Portal da Transparência e Obrasgov. Os dados são padronizados pelo código IBGE e gravados nas tabelas `gold` do Postgres, que o app lê. Pré-requisitos: Docker, [uv](https://docs.astral.sh/uv/) e Rust.
+
+```bash
+cd data
+make test   # offline: Python com amostra real gravada + Rust
+make tudo   # do zero: .env, Postgres + Flyway, coleta, normalização, carga e checagens (precisa de internet)
+```
+
+Fontes, camadas, regras e limitações estão em [data/README.md](data/README.md). O benchmark Rust × Python está em [docs/benchmark.md](docs/benchmark.md).
+
 Veja o [plano do projeto](docs/PLANO.md) e o [guia de trabalho](docs/COMO-TRABALHAMOS.md).
