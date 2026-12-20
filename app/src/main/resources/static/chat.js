@@ -67,7 +67,7 @@ form.addEventListener('submit', async event => {
         const resultado = await response.json();
         if (!response.ok) throw new Error(resultado.mensagem || 'Não foi possível consultar a IA.');
         mensagem('assistant', 'Assistente', resultado.resposta,
-            resultado.ano + ' · Dados fictícios · ' + resultado.fonte);
+            resultado.ano + ' · ' + resultado.fonte);
     } catch (error) {
         mensagem('error', 'Falha na consulta', error.message || 'Tente novamente.');
         if (!pergunta.value) pergunta.value = texto;

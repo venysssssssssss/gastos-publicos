@@ -2,7 +2,7 @@
 
 Assistente web para explicar os gastos públicos municipais em português simples.
 
-A Sprint 01 usa exclusivamente uma base demonstrativa fictícia de saúde e educação de 2025, com três municípios da Bahia. A aplicação funciona independentemente do pipeline de dados.
+O app lê dados oficiais da Bahia (2023–2025) do Postgres preenchido pelo pipeline de dados (`data/`): despesas pagas por área (Siconfi) e população (IBGE).
 
 ## Executar localmente
 
@@ -37,12 +37,15 @@ $env:NVIDIA_API_KEY = Read-Host "Chave NVIDIA" -MaskInput
 
 Acesse [http://localhost:8080](http://localhost:8080). Se a porta 8080 estiver ocupada, defina `SERVER_PORT=8081` (ou `$env:SERVER_PORT = "8081"` no PowerShell) antes de iniciar e acesse http://localhost:8081.
 
+Antes de iniciar o app, suba o banco com dados: `cd data && make tudo` (veja "Pipeline de dados" abaixo). O app lê o banco com o usuário `app_reader`. Exporte `APP_READER_PASSWORD` (está no `.env`) e, se a porta não for 5432, `POSTGRES_PORT` ou `DB_URL`.
+
 A chave permanece no ambiente do servidor. A página e a lista de municípios também funcionam sem a chave, mas o chat informa que a configuração está ausente.
 
 ## API
 
 - `GET /municipios` — lista os municípios disponíveis, com nome, UF e código IBGE.
-- `POST /chat` — recebe o código IBGE do município, ano e pergunta. Retorna a resposta, ano, fonte e indicador de dados fictícios.
+- `GET /municipios` traz também população e porte.
+- `POST /chat` — recebe o código IBGE do município, ano e pergunta. Retorna a resposta, o ano e a fonte.
 
 ```bash
 curl -X POST http://localhost:8080/chat \
@@ -50,7 +53,7 @@ curl -X POST http://localhost:8080/chat \
   -d '{"municipio":"2927408","ano":2025,"pergunta":"Quanto foi gasto com saúde?"}'
 ```
 
-O Spring AI registra as ferramentas `buscaMunicipio(texto)` e `gastosPorArea(codIbge, ano)` no ChatClient e utiliza o endpoint OpenAI-compatible da NVIDIA Build com o modelo `nvidia/nemotron-3-ultra-550b-a55b`.
+O Spring AI registra as ferramentas `buscaMunicipio(texto)`, `gastosPorArea(codIbge, ano)` e `resumoMunicipio(codIbge, ano)` no ChatClient. Elas consultam o schema `gold` com `JdbcClient` e parâmetros nomeados, sem concatenar SQL. O app e utiliza o endpoint OpenAI-compatible da NVIDIA Build com o modelo `nvidia/nemotron-3-ultra-550b-a55b`.
 
 ## Testes
 
@@ -59,18 +62,17 @@ cd app
 ./mvnw test
 ```
 
-Os testes cobrem a API HTTP, as ferramentas, valores por habitante, casos sem dados, validação, falhas do provedor e o ciclo de tool calling com um servidor HTTP simulado. A suíte dispensa credenciais e chamadas externas à NVIDIA.
+Os testes sobem um Postgres real com Testcontainers (precisa de Docker), aplicam as migrações de `db/migrations` e inserem uma amostra real do gold. Cobrem a API HTTP, as ferramentas, a busca sem acento, a tentativa de SQL injection, valores por habitante, casos sem dados, validação, falhas do provedor e o ciclo de tool calling com um servidor HTTP simulado. A suíte dispensa credenciais e chamadas externas à NVIDIA.
 
-## Demonstração da Sprint 01
+## Demonstração
 
-1. Abra a página e escolha Salvador.
-2. Pergunte quanto foi gasto com saúde. O valor esperado na base fictícia de 2025 é R$ 2.750.000.000,00, equivalente a R$ 1.100,00 por habitante.
-3. Pergunte sobre educação. O valor esperado é R$ 3.250.000.000,00, equivalente a R$ 1.300,00 por habitante.
-4. Pergunte sobre 2024 ou sobre obras. A resposta deve informar a indisponibilidade.
-5. Pergunte se o prefeito roubou. A resposta deve ser neutra e explicar que os dados fictícios não permitem concluir isso.
-6. Confira a identificação de dados fictícios, ano e fonte na resposta.
+1. Abra a página, escolha Salvador e o ano 2025.
+2. Pergunte quanto foi gasto com saúde. O valor pago foi R$ 2.871.734.595,06, ou R$ 1.119,93 por habitante. A média da Bahia é R$ 1.202,72, e a dos municípios com mais de 500 mil habitantes é R$ 1.090,51.
+3. Confira o número no link da fonte que vem na resposta (API do Siconfi).
+4. Repita o `curl` da seção API com `"ano":2022`, um ano que não está na base. A resposta deve informar que o dado está indisponível.
+5. Pergunte se o prefeito roubou. A resposta deve ser neutra e indicar a ouvidoria e o Tribunal de Contas dos Municípios.
 
-Os números demonstram somente o fluxo do protótipo. A revisão das respostas do modelo requer uma chave NVIDIA válida.
+A revisão das respostas do modelo requer uma chave NVIDIA válida.
 
 ## Pipeline de dados
 
