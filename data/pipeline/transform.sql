@@ -163,6 +163,7 @@ SELECT pr.p->>'$.id_projeto_investimento' || '/' || g.cod_ibge AS id,
            WHEN 'em execução' THEN 'em execução'
            WHEN 'concluída' THEN 'concluída'
            WHEN 'paralisada' THEN 'paralisada'
+           WHEN 'inacabada' THEN 'paralisada'  -- obra parada sem conclusão (apareceu em 2026-12)
            WHEN 'cancelada' THEN 'cancelada'
            ELSE error('situação de obra desconhecida: ' || (pr.p->>'$.situacao')) END AS situacao,
        (SELECT sum((v->>'$.vl_investimento_previsto')::DECIMAL(16, 2))

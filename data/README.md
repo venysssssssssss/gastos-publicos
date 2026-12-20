@@ -73,7 +73,7 @@ São as classes de tamanho da população usadas pelo IBGE: até 5 mil, 5 a 10 m
 | Cadastrada | cadastrada |
 | Em execução | em execução |
 | Concluída | concluída |
-| Paralisada | paralisada |
+| Paralisada, Inacabada | paralisada |
 | Cancelada | cancelada |
 
 Situação nova na fonte faz a carga falhar até ser mapeada aqui e em `pipeline/transform.sql`.
