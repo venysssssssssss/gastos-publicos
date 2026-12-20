@@ -1,7 +1,7 @@
 use std::fs::File;
 use std::io::{BufReader, BufWriter, Read};
 
-use anyhow::{bail, Context, Result};
+use anyhow::{Context, Result, bail};
 
 /// uso: normalizer <entrada.csv | -> <saida.parquet>   (`-` lê da entrada padrão)
 fn main() -> Result<()> {
@@ -12,7 +12,9 @@ fn main() -> Result<()> {
     let leitor: Box<dyn Read> = if entrada == "-" {
         Box::new(BufReader::new(std::io::stdin().lock()))
     } else {
-        Box::new(BufReader::new(File::open(entrada).with_context(|| format!("abrindo {entrada}"))?))
+        Box::new(BufReader::new(
+            File::open(entrada).with_context(|| format!("abrindo {entrada}"))?,
+        ))
     };
     // escreve em .tmp e renomeia: Parquet pela metade nunca fica com o nome final
     let tmp = format!("{saida}.tmp");

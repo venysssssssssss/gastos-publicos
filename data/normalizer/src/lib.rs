@@ -11,7 +11,7 @@
 use std::io::{Read, Write};
 use std::sync::Arc;
 
-use anyhow::{bail, Context, Result};
+use anyhow::{Context, Result, bail};
 use arrow::array::{ArrayRef, Date32Builder, Decimal128Builder, StringBuilder};
 use arrow::datatypes::{DataType, Field, Schema};
 use arrow::record_batch::RecordBatch;
@@ -79,7 +79,11 @@ impl Coluna {
     fn novo(tipo: Tipo) -> Self {
         match tipo {
             Tipo::Texto => Coluna::Texto(StringBuilder::new()),
-            Tipo::Valor => Coluna::Valor(Decimal128Builder::new().with_precision_and_scale(18, 2).unwrap()),
+            Tipo::Valor => Coluna::Valor(
+                Decimal128Builder::new()
+                    .with_precision_and_scale(18, 2)
+                    .unwrap(),
+            ),
             Tipo::Data => Coluna::Data(Date32Builder::new()),
         }
     }
@@ -119,13 +123,23 @@ pub fn normalizar(mut entrada: impl Read, saida: impl Write + Send) -> Result<us
     let mut amostra = vec![0u8; 64 * 1024];
     let n = entrada.read(&mut amostra)?;
     amostra.truncate(n);
-    let encoding = if parece_utf8(&amostra) { UTF_8 } else { WINDOWS_1252 };
+    let encoding = if parece_utf8(&amostra) {
+        UTF_8
+    } else {
+        WINDOWS_1252
+    };
     let decodificado = DecodeReaderBytesBuilder::new()
         .encoding(Some(encoding))
         .build(std::io::Cursor::new(amostra).chain(entrada));
 
-    let mut csv = csv::ReaderBuilder::new().delimiter(b';').from_reader(decodificado);
-    let cabecalhos: Vec<String> = csv.headers()?.iter().map(|h| h.trim().to_string()).collect();
+    let mut csv = csv::ReaderBuilder::new()
+        .delimiter(b';')
+        .from_reader(decodificado);
+    let cabecalhos: Vec<String> = csv
+        .headers()?
+        .iter()
+        .map(|h| h.trim().to_string())
+        .collect();
     let tipos: Vec<Tipo> = cabecalhos.iter().map(|h| tipo_da_coluna(h)).collect();
     let schema = Arc::new(Schema::new(
         cabecalhos
@@ -142,7 +156,9 @@ pub fn normalizar(mut entrada: impl Read, saida: impl Write + Send) -> Result<us
             .collect::<Vec<_>>(),
     ));
 
-    let props = WriterProperties::builder().set_compression(Compression::SNAPPY).build();
+    let props = WriterProperties::builder()
+        .set_compression(Compression::SNAPPY)
+        .build();
     let mut writer = ArrowWriter::try_new(saida, schema.clone(), Some(props))?;
     let mut colunas: Vec<Coluna> = tipos.iter().map(|&t| Coluna::novo(t)).collect();
     let mut no_lote = 0;
@@ -152,10 +168,15 @@ pub fn normalizar(mut entrada: impl Read, saida: impl Write + Send) -> Result<us
     while csv.read_record(&mut registro)? {
         let linha = total + 2; // +1 cabeçalho, +1 base 1
         if registro.len() != colunas.len() {
-            bail!("linha {linha}: {} campos, esperado {}", registro.len(), colunas.len());
+            bail!(
+                "linha {linha}: {} campos, esperado {}",
+                registro.len(),
+                colunas.len()
+            );
         }
         for ((col, campo), nome) in colunas.iter_mut().zip(registro.iter()).zip(&cabecalhos) {
-            col.push(campo).with_context(|| format!("linha {linha}, coluna {nome:?}"))?;
+            col.push(campo)
+                .with_context(|| format!("linha {linha}, coluna {nome:?}"))?;
         }
         no_lote += 1;
         total += 1;
@@ -172,7 +193,10 @@ pub fn normalizar(mut entrada: impl Read, saida: impl Write + Send) -> Result<us
 }
 
 fn lote(schema: &Arc<Schema>, colunas: &mut [Coluna]) -> Result<RecordBatch> {
-    Ok(RecordBatch::try_new(schema.clone(), colunas.iter_mut().map(Coluna::finish).collect())?)
+    Ok(RecordBatch::try_new(
+        schema.clone(),
+        colunas.iter_mut().map(Coluna::finish).collect(),
+    )?)
 }
 
 #[cfg(test)]

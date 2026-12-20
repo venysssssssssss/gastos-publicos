@@ -9,8 +9,13 @@ fn latin1_com_acentos_negativo_e_vazio() {
     let mut parquet = Vec::new();
     assert_eq!(normalizer::normalizar(&csv[..], &mut parquet).unwrap(), 3);
 
-    let lote = ParquetRecordBatchReaderBuilder::try_new(Bytes::from(parquet)).unwrap()
-        .build().unwrap().next().unwrap().unwrap();
+    let lote = ParquetRecordBatchReaderBuilder::try_new(Bytes::from(parquet))
+        .unwrap()
+        .build()
+        .unwrap()
+        .next()
+        .unwrap()
+        .unwrap();
     let schema = lote.schema();
     assert_eq!(schema.field(1).name(), "NOME MUNICÍPIO");
     assert_eq!(schema.field(2).data_type(), &DataType::Date32);
@@ -35,8 +40,13 @@ fn utf8_tambem_funciona() {
     let csv = "\"NOME\";\"VALOR\"\n\"SÃO FÉLIX\";\"1,00\"\n";
     let mut parquet = Vec::new();
     normalizer::normalizar(csv.as_bytes(), &mut parquet).unwrap();
-    let lote = ParquetRecordBatchReaderBuilder::try_new(Bytes::from(parquet)).unwrap()
-        .build().unwrap().next().unwrap().unwrap();
+    let lote = ParquetRecordBatchReaderBuilder::try_new(Bytes::from(parquet))
+        .unwrap()
+        .build()
+        .unwrap()
+        .next()
+        .unwrap()
+        .unwrap();
     assert_eq!(lote.column(0).as_string::<i32>().value(0), "SÃO FÉLIX");
 }
 
