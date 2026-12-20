@@ -16,6 +16,7 @@ O banco é o **contrato** entre os dois lados. O pipeline de dados escreve no sc
 
 São 5 sprints de 1 semana, em ritmo leve. Cada sprint é um **milestone** no GitHub, e cada tarefa é uma **issue**.
 
+- [Quadro (Kanban)](https://github.com/users/venysssssssssss/projects/5): todas as issues em Todo / In Progress / Done. Arraste o card quando começar e quando terminar.
 - [Milestones](https://github.com/venysssssssssss/gastos-publicos/milestones): mostram quanto falta em cada sprint.
 - [Issues](https://github.com/venysssssssssss/gastos-publicos/issues): é nelas que fica cada tarefa, com o contexto, o passo a passo e o critério de pronto.
 
