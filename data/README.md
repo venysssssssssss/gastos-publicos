@@ -91,7 +91,7 @@ Com essa tabela, nenhum nome fica sem casar. Se aparecer um nome novo sem casame
 
 ## Limitações conhecidas
 
-- **Siconfi**: município que não entregou a DCA no ano fica sem linhas (6 casos em 2023–2025). O app deve responder que o dado está indisponível.
+- **Siconfi**: município que não entregou a DCA no ano fica sem linhas (6 ou 7 respostas vazias em 2023–2025, conforme o dia da coleta). O app deve responder que o dado está indisponível.
 - **Emendas**: cerca de 75% das emendas da BA no recorte são "Múltiplo" ou estaduais, sem uma cidade só, e ficam de fora (contadas como rejeitadas no `carga_log`).
 - **Transferências**: repasses a fundos estaduais não têm município e ficam de fora. Os estornos (valores negativos) entram na soma anual.
 - **Obras**: projetos sem município na geometria ficam de fora. Em obras que passam por várias cidades, o `valor_previsto` se repete em cada cidade, então não some esse valor entre municípios.
