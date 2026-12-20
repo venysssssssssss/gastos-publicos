@@ -11,6 +11,8 @@ import httpx
 from collectors.common import ANOS, BRONZE, get_json, salvar
 
 API = "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca"
+# ponytail: ritmo fixo de 2 req/s medido na mão (3,5 req/s já leva 429 em ~1 min). A API não manda Retry-After.
+INTERVALO = 0.5
 
 
 def url_dca(cod_ibge: str, ano: int) -> str:
@@ -22,7 +24,7 @@ def baixar(http: httpx.Client, cod_ibge: str, ano: int) -> str:
     if destino.exists():
         return "pulado"
     url = url_dca(cod_ibge, ano)
-    payload = get_json(http, url, f"siconfi {cod_ibge}/{ano}")
+    payload = get_json(http, url, f"siconfi {cod_ibge}/{ano}", INTERVALO)
     if payload.get("hasMore"):
         raise RuntimeError(f"paginação não tratada: {url}")
     salvar(destino, url, payload)
@@ -33,7 +35,6 @@ def main() -> None:
     municipios = json.loads((BRONZE / "ibge" / "municipios.json").read_text())["payload"]
     tarefas = [(str(m["id"]), ano) for ano in ANOS for m in municipios]
     contagem: dict[str, int] = {}
-    # ponytail: 4 conexões em paralelo; a API do Tesouro limita requisições, não aumente sem medir.
     with httpx.Client(timeout=60) as http, ThreadPoolExecutor(4) as pool:
         for status in pool.map(lambda t: baixar(http, *t), tarefas):
             contagem[status] = contagem.get(status, 0) + 1
